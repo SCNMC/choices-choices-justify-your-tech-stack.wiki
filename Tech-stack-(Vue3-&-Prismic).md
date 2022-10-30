@@ -15,7 +15,9 @@ Ik werk aan dezelfde opdracht als in de vorige sprint namelijk de cmd midterm we
 
 Vue (view) is een javascript framework voor het maken van user interfaces. Het geeft een component based programming model dat geschikt is voor het makkelijk bouwen van simpele en complexe user interfaces. Het is een client side framework die dus client site renderd. 
 
-# Prismic.io
+# Prismic.io <img width="30" alt="Schermafbeelding 2022-10-13 om 21 27 48" src="https://user-images.githubusercontent.com/90189750/198900627-4cecbb6b-e12d-46bc-947d-1fc9c6063aee.png">
+
+
 
 Prismic is een headless content management systeem dat word gebruikt voor het beheren van content. Deze content word gebruik om de website te voorzien van de nodige informatie. ‍
 Het voordeel hiervan is dat je in 1 systeem werkt en niet in niet in twee systemen hoeft te werken. De content wordt toegevoegd en geeft jou JSON terug. Deze kan je fetchen in de door jou gekozen framework en renderen in je pagina. 
