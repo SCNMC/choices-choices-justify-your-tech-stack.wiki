@@ -1,17 +1,9 @@
-# Introductie
+# Introductie 
 
 Voor dit project ben ik een andere techstack gaan gebruiken. Voornamelijk een andere framework. Het doel hiervan is om te leren kiezen voor de juiste tech stack bij verschillende projecten. Elk project is anders en vraagt andere aandachtspunten. In deze sprint ben ik kennis gaan maken met Vue 3 een javascript framework en Prismic.io een content management systeem. 
 Ik werk aan dezelfde opdracht als in de vorige sprint namelijk de cmd midterm website. Ik ben deze opnieuw aan bouwen maar dan in plaats van Sveltekit in Vue 3. Omdat ik geen kennis had van Vue 3 is het voor mij veel lezen en tutorials kijken. Ik ben door het bouwen van deze website  in vue en prismic al veel dingen tegengekomen die in svelte veel beter waren, ik hoop dit beter uit te leggen in deze wiki.
 
 # Vue 3   <img width="30" alt="Schermafbeelding 2022-10-13 om 21 27 48" src="https://user-images.githubusercontent.com/90189750/198900551-07dc238b-5c7f-4137-9fa5-7fe6a63b0af5.png">
-
-
-
-
-
-
-
-
 
 Vue (view) is een javascript framework voor het maken van user interfaces. Het geeft een component based programming model dat geschikt is voor het makkelijk bouwen van simpele en complexe user interfaces. Het is een client side framework die dus client site renderd. 
 
