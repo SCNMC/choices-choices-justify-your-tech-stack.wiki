@@ -2,7 +2,7 @@
 
 ## Lighthouse performance 
 
-Tijden het project heb ik een lighthouse check gedaan om te kijken wat de perfomance is. De site is op dit moment nog niet af maar heeft nu al een performance van 88%. Ik heb gemerkt dat het meeste komt door gebruik van javascript. Naar mijn idee vergt een framework als vue veel javascript rekenkracht en met het gebruik van Prismic en de packages neig je al snel naar veel javascript minifying en code splitting van javascript. Wanneer je dus een grote website maakt en dit niet toepast, kan dit groot effect hebben op de user experience. 
+Tijden het project heb ik een lighthouse check gedaan om te kijken wat de perfomance is. De site is op dit moment nog niet af maar heeft nu al een performance van 88%. Ik heb gemerkt dat het meeste komt door gebruik van javascript. Naar mijn idee vergt een framework als vue veel javascript rekenkracht dan heb ik het meer over de combinatie met prismic. Ik heb gemerkt dat bijna de gehele libary word ingeldan terwijl ik sommige functies niet gebruik. 
 
 <img width="500" alt="Schermafbeelding 2022-10-31 om 13 29 14" src="https://user-images.githubusercontent.com/90189750/199007945-fdc339e5-8647-4b5c-b001-328c0d0661f5.png">
 
@@ -72,3 +72,7 @@ Dit heeft niks te maken met het gebruik van vue 3. Dit kan ik verbeteren door ni
 <img width="500" alt="Schermafbeelding 2022-10-31 om 17 48 36" src="https://user-images.githubusercontent.com/90189750/199063288-63109bd1-ae2d-4a12-ad76-6d75df593efd.png">
 
 De lighthouse geeft een score van 100% aan voor accessibility. Dit is natuurlijk al een goed begin als accessibility jou doel is voor de website met het gebruik van een framework. Natuurlijk geeft een lighthouse check niet volledig aan dat je website optimaal is. Het volgen van de handmatige Ally checklist zorgt ervoor dat je minder over het hoofd ziet.
+
+# client side 
+
+Vue 3 is een een client side framework. Dit betekent dus dat wanneer javascript eruit ligt de gebruiker de website niet meer kan gebruiken. Dit is nadelig voor de user experience. De optie voor ssr is er wel maar dat is wel meer werk. Ik zou dan liever kiezen voor Nuxt 3 die al een ingebouwde ssr heeft. 
